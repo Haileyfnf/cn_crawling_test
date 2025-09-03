@@ -1,0 +1,18 @@
+# 샤오홍슈 크롤러 필수 패키지
+
+# Appium 관련 (필수)
+Appium-Python-Client>=3.1.0
+selenium>=4.15.0
+
+# 데이터 처리 (필수)
+pandas>=2.0.0
+sqlalchemy>=2.0.0
+
+# HTTP 요청 (필수)
+requests>=2.31.0
+
+# Snowflake 연결 (필수)
+snowflake-connector-python>=3.5.0
+
+# GPT Vision API (선택사항)
+openai>=1.0.0
